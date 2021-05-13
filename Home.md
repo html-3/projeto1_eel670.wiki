@@ -33,6 +33,6 @@ Perceba que a ordem dos diretórios e documentos está conforme sua relevância 
 # Sobre a equipe
 Somos alunos de Engenharia de Controle e Automação e dividimos as tarefas da seguinte forma:
 - Caio Castro - [DRE] - [Tarefa]
-- Diego Freitas - [DRE] - [Tarefa]
+- Diego Freitas - [120036577] - [Tarefa]
 - Henrique Marques - 120034428 - [Tarefa]
 - Igor [sobrenome] - [DRE] - [Tarefa]
