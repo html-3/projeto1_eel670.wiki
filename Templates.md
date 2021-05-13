@@ -1,0 +1,1 @@
+O template base é o `layout.html`
